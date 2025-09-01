@@ -1,0 +1,8 @@
+câu 1,2 buttom 
+câu 3 buttom mạng xã hội 
+câu 4 buttom phân trang 
+câu 5 ul,li dựng khối danh sách
+câu 6,7 table
+câu 8-11 inline-block
+câu 12 background
+câu 13 đăng nhập/ đăng xuất
